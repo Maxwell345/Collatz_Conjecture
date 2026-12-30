@@ -1,0 +1,80 @@
+name = "collatz_powers"
+version = "0.1.0"
+defaultTargets = ["Hailstone"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.24.0"
+
+[[lean_lib]]
+name = "Hailstone"
+
+[[lean_lib]]
+name = "Frequency"
+
+[[lean_lib]]
+name = "Orbits"
+
+[[lean_lib]]
+name = "Renewal"
+
+[[lean_lib]]
+name = "Waiting"
+
+[[lean_lib]]
+name = "ShortInterval"
+
+[[lean_lib]]
+name = "Concentration"
+
+[[lean_lib]]
+name = "Growth"
+
+[[lean_lib]]
+name = "Band"
+
+[[lean_lib]]
+name = "Clusters"
+
+[[lean_lib]]
+name = "CriticalRoot"
+
+[[lean_lib]]
+name = "Positive"
+
+[[lean_lib]]
+name = "Peaks"
+
+[[lean_lib]]
+name = "Terminal"
+
+[[lean_lib]]
+name = "LinearCount"
+
+[[lean_lib]]
+name = "CriticalBounds"
+
+[[lean_lib]]
+name = "FirstNegative"
+
+[[lean_lib]]
+name = "Direct"
+
+[[lean_lib]]
+name = "DirectLimit"
+
+[[lean_lib]]
+name = "Binary"
+
+[[lean_lib]]
+name = "IntervalMoment"
+
+[[lean_lib]]
+name = "Spacing"
+
+[[lean_lib]]
+name = "ClusterTails"
+
+[[lean_lib]]
+name = "Normal"

@@ -1,14 +1,26 @@
-# 考拉兹轨道中的首次下降与二进赋值
+# 考拉兹猜想证明
 
-**First descent and dyadic valuations in Collatz orbits**
+**Proof of the Collatz Conjecture · Work in progress**
 
-[中文论文 PDF](paper/power-zh.pdf) · [English PDF](paper/power-en.pdf) · [定理 1 源码](lean/Hailstone.lean) · [论文与代码对照表](lean/MAP.md) · [下载整个仓库](https://github.com/Maxwell345/collatz-hailstone/archive/refs/heads/main.zip)
-
-> **审阅稿 · Draft for review**
+> **目前只完成了部分研究，尚未证明考拉兹猜想。**
 >
-> 中英文手稿日期为 2026 年 12 月 30 日。Lean 源码尚未编译，部分结论仍缺证明或以明确列出的估计为前提。本文未证明考拉兹猜想。
+> 我们的两周目标是在 **2027 年 1 月 13 日** 前给出一份可独立核查的完整证明。现阶段，手稿研究的是有限时间内一批起点的统计规律，仍需排除始终落在例外集合中的单个起点。
 >
-> These Lean 4 proof drafts have not been compiled or checked by the Lean kernel. Some arguments are conditional or incomplete. The Collatz conjecture remains open.
+> **Only partial results are available. The conjecture remains open.**
+>
+> Our two-week goal is to produce a complete, independently checkable proof by **January 13, 2027**. The manuscript studies statistics over finite windows. It remains to rule out individual starting values that could stay exceptional at every scale.
+
+## 阶段性成果 · Current results
+
+《考拉兹轨道中的首次下降与二进赋值》 · *First descent and dyadic valuations in Collatz orbits*
+
+2026 年 12 月 30 日 · 30 December 2026
+
+[中文论文 PDF](paper/power-zh.pdf) · [English PDF](paper/power-en.pdf) · [定理 1 源码](lean/Hailstone.lean) · [论文与代码对照表](lean/MAP.md) · [下载整个仓库](https://github.com/Maxwell345/Collatz_Conjecture/archive/refs/heads/main.zip)
+
+**验证状态**　中英文手稿尚待独立审阅。Lean 4 源码尚未编译或通过内核验证，部分推导依赖尚未证明的估计，具体范围见[逐项对照表](lean/MAP.md)。
+
+**Verification status**　The manuscripts await independent review. The Lean 4 drafts have not been compiled or checked by the Lean kernel. The [coverage table](lean/MAP.md) identifies incomplete proofs and conditional arguments.
 
 ## 定理 1　冰雹穿幂定理
 
@@ -36,6 +48,6 @@ Both endpoints count. Tripling an odd integer and adding one counts as one step,
 
 For Theorem 1, start with `Hailstone.hailstone_divisibility` and `Hailstone.hailstone_uniform`. The combined file and the modular project are alternative layouts of the same draft. The target versions are Lean 4.24.0 and Mathlib v4.24.0.
 
-欢迎在 [Issues](https://github.com/Maxwell345/collatz-hailstone/issues) 反馈数学或代码问题，请附上论文式号或源码位置，以及可复现的诊断信息。
+欢迎在 [Issues](https://github.com/Maxwell345/Collatz_Conjecture/issues) 反馈数学或代码问题，请附上论文式号或源码位置，以及可复现的诊断信息。
 
 For review comments, please include the equation number or source location and any reproducible diagnostics.
